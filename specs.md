@@ -1,3 +1,5 @@
+**Team:** Eppu Heilimo
+
 **The purpose of the application:**   
 The application is a client - server chat which allows users to chat with each other with a user interface. The data is sent from client to server which will send it to the corresponding client. All users are capable of creating their server by default. The connection is done by knowing the IP address of the server. 
 
@@ -16,3 +18,14 @@ SQL database could be used if the user wants to create a bigger server. For now,
 
 **Mockup**
 ![](http://student.labranet.jamk.fi/~H8566/mychat.png)
+
+**Anything else**
+The application will need port forwarding on the server side, but the connection from the client to server should be safe. Application will be using more than one thread.
+
+**How the project will progress**
+* Create simple UI
+* Create basic client-server connection
+* Update the UI
+* Create functionality to the client side
+* Create functionality to the server side
+
