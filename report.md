@@ -83,4 +83,12 @@ Jatkokehitysideoita on paljon, mutta tässä on keskeisimmät joita saatan josku
 | 14 | Client ja Serveri puolen korjaaminen, uudelleenkirjoittaminen | 16h |
 | 15 | Bugien etsimistä ja korjaamista | 6h |
 
+### 6. Analyysi
+Projektin aikana opin wpf controllien tyylien muuttamista, kun yritin saada Buttonin toimimaan TabControllin sisällä ilman että TabItemissa on reunat joista painaessa TabItem valitaan päälimmäiseksi. Tarkoitus oli siis muuttaa TabItem pelkäksi napiksi josta painamalla ei vaihdeta lehteä vaan aiheutetaan Click event.   
+Olen ennen kirjoittanut UDP:ta käyttäen soketti ohjelmia Javalla, mutta tässä projektissa lähdin käyttämään TCP sokettia joka aiheutti paljon hämmästelyä, jonka vuoksi opin UDP ja TCP -protokollien erot.   
+Olen hyvin kiinostunut sokettien ohjelmoinnista mm. peleissä, joten tulevaisuudessa tulen opettelemaan lisää sokettien ohjelmointia.    
+Lisäksi pitäisi opetella enemmän Data bindingia, jota ohjelmassa ei käytetty. 
+
+### 7. Itsearviointi
+Ohjelmassa ei käytetty kaikkia kurssilla opetettuja ominaisuuksia. Keskityin myös ehkä hieman liikaa sokettien ohjelmointiin, joka vei 70% ajasta jolloin 55 tuntia hupeni hyvin nopeasti. Ohjelmassa alkuperäisesti olisi ollut useampi ikkuna kuin kaksi ja lopullinen ohjelma on tästä syystä hieman tynkä. Opin kuitenkin harjoitustyön aikana paljon uutta. En osaa sanoa tarkkaa pisteytystä ohjelmasta. Aikaa ohjelmaan on käytetty kuitenkin yli 50 tuntia. Jos 30 pistettä on täydet niin kyllä uskoisin että yli puolet siitä kuuluisi ohjelmalla saada. 
 
