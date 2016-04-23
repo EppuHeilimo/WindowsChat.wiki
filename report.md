@@ -44,16 +44,20 @@ Ohjelmasta puuttuu useita ominaisuuksia joita ohjelmaan oli tarkoitus tehdä. Tu
 * Teema asetukset 
 
 ### 3.3 Kuvia
-![Kuva 1](http://student.labranet.jamk.fi/~H8566/SimpleChat/Connect.PNG)
+![Kuva 1](http://student.labranet.jamk.fi/~H8566/SimpleChat/Connect.PNG)   
+
 Kuva 1, Yhdistäminen ja kanavan luonti
 
-![Kuva 2](http://student.labranet.jamk.fi/~H8566/SimpleChat/ConnectWindow.PNG)
+![Kuva 2](http://student.labranet.jamk.fi/~H8566/SimpleChat/ConnectWindow.PNG)   
+
 Kuva 2, ConnectWindow
 
-![Kuva 3](http://student.labranet.jamk.fi/~H8566/SimpleChat/UserConnected%20and%20sent%20message.PNG)
+![Kuva 3](http://student.labranet.jamk.fi/~H8566/SimpleChat/UserConnected%20and%20sent%20message.PNG)   
+
 Kuva 3, Viestin saaminen
 
-![Kuva 4](http://student.labranet.jamk.fi/~H8566/SimpleChat/Disconnect.PNG)
+![Kuva 4](http://student.labranet.jamk.fi/~H8566/SimpleChat/Disconnect.PNG)   
+
 Kuva 4, Disconnect
 
 ## 4. Ongelmat, bugit, jatkokehitys
@@ -73,7 +77,7 @@ Jatkokehitysideoita on paljon, mutta tässä on keskeisimmät joita saatan josku
 
 ### 5. Ajankäyttö
 
-| Viikko | Mitä tehtiin | Aika |
+| Viikko | Mitä tehtiin | Aika (saattoi mennä enemmänkin) |
 |:----:|:----:|:-----:|
 | 11 | Käyttöliittymä | 5h |
 | 12 | Käyttöliittymän funktionaalisuus (paljon aikaa meni saada nappi toimimaan oikein tabcontrollissa) | 8h |
