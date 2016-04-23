@@ -50,11 +50,12 @@ Kuva 1, Yhdistäminen ja kanavan luonti
 
 ![Kuva 2](http://student.labranet.jamk.fi/~H8566/SimpleChat/ConnectWindow.PNG)   
 
-Kuva 2, ConnectWindow
+Kuva 2, ConnectWindow   
+
 
 ![Kuva 3](http://student.labranet.jamk.fi/~H8566/SimpleChat/UserConnected%20and%20sent%20message.PNG)   
+Kuva 3, Viestin saaminen   
 
-Kuva 3, Viestin saaminen
 
 ![Kuva 4](http://student.labranet.jamk.fi/~H8566/SimpleChat/Disconnect.PNG)   
 
