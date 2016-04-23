@@ -17,8 +17,7 @@
 * **6. Analyysi**
 * **7. Itsearviointi**
 
-
-
-
-
 ***
+
+## Johdanto
+SimpleChat on Windows-ohjelmointi kurssilla tehty harjoitustyö. SimpleChat on WPF:ää käyttäen luotu teksti chatti ohjelma, jolla voidaan lähettää viestejä kahden tai useamman käyttäjän kesken.
