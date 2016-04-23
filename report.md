@@ -35,4 +35,43 @@ SimpleChat ohjelma mahdollistaa oman kanavan avaamisen. Kanavan avaus tapahtuu p
 
 Kanavalle yhdistäminen tapahtuu samasta näppäimestä kuin kanavan luominen. Yhdistämiseen tarvitaan kanavan ipv4 osoite ja portti. "Channel name" on clientin puoleinen nimi mistä käyttäjä voi tunnistaa kyseisen kanavan. "Nickname" on nimi joka on uniikki käyttäjälle kyseisen kanavan sisällä, useita saman nimisiä käyttäjiä ei voi yhdistää samaan kanavaan. Käyttäjän painaessa "Connect" -nappia ohjelma yrittää lähettää valitulle kanavalle paketin joka sisältää käyttäjän nimen. Jos yhdistys onnistuu, kanava tiedottaa kaikille käyttäjille käyttäjän yhdistymisestä. Ohjelma avaa uuden säikeen odottamaan viestejä palvelimen puolelta. 
 
-Käyttäjä voi lähettää kanavalle viestejä jotka palvelin lähettää kaikille käyttäjille, jotka ovat yhdistäneet kanavalle (katso kuva 3).
+Käyttäjä voi lähettää kanavalle viestejä jotka palvelin lähettää kaikille käyttäjille, jotka ovat yhdistäneet kanavalle (katso kuva 3). Käyttäjä voi poistua kanavalta kirjoittamalla /quit, /disconnect tai /exit jolloin palvelin poistaa käyttäjän listoiltaan ja ilmoittaa muille käyttäjille poistumisesta. Poistumisesta ilmoitetaan myös jos "Close event" käsitellään. (Katso kuva 4)
+
+### 3.2 Tulevaisuuden ominaisuudet
+Ohjelmasta puuttuu useita ominaisuuksia joita ohjelmaan oli tarkoitus tehdä. Tulevaisuuden ominaisuuksia:
+* Kirjainmerkit
+* Historia
+* Teema asetukset 
+
+### 3.3 Kuvia
+![Kuva 1](http://student.labranet.jamk.fi/~H8566/SimpleChat/Connect.PNG)
+Kuva 1, Yhdistäminen ja kanavan luonti
+
+![Kuva 2](http://student.labranet.jamk.fi/~H8566/SimpleChat/ConnectWindow.PNG)
+Kuva 2, ConnectWindow
+
+![Kuva 3](http://student.labranet.jamk.fi/~H8566/SimpleChat/UserConnected%20and%20sent%20message.PNG)
+Kuva 3, Viestin saaminen
+
+![Kuva 4](http://student.labranet.jamk.fi/~H8566/SimpleChat/Disconnect.PNG)
+Kuva 4, Disconnect
+
+## 4. Ongelmat, bugit, jatkokehitys
+### 4.1 Ongelmat
+Ohjelmistoa tehdessä suurin ongelma oli TCP yhteyden luominen usealle käyttäjälle yhteen palvelimeen. C#:sta löytyi asynkroninen BeginAcceptTCPClient funktio, jolla yhteyksiä saatiin asynkronisesti yhdistettyä, mutta toteutus tapa aiheutti ongelman serverin sammuttamisessa. Kun TCPListener sammutetaan kyseinen funktio aiheuttaa exceptionin, eikä kyseisellä funktiolla ole yksinkertaista lopettamiskeinoa. Lopullinen toteutus nappaa exceptionin, ja ei tee sillä mitään. Tämä tiedettävästi aiheuta suurempia ongelmia ([Stackoverflow](http://stackoverflow.com/questions/1173774/stopping-a-tcplistener-after-calling-beginaccepttcpclient)). 
+
+### 4.2 Bugit
+Ohjelman viimeisimmässä versiossa ei ole löytynyt bugeja. 
+
+### 4.3 Jatkokehitys
+Jatkokehitysideoita on paljon, mutta tässä on keskeisimmät joita saatan joskus tehdä:
+* Kirjainmerkit
+* Historia
+* Teema asetukset 
+* Mahdollisuus luoda SQLite kanta johon tallennetaan käyttäjiä
+* Voice chat
+
+### 5. Ajankäyttö
+
+
+
