@@ -73,5 +73,12 @@ Jatkokehitysideoita on paljon, mutta tässä on keskeisimmät joita saatan josku
 
 ### 5. Ajankäyttö
 
+| Viikko | Mitä tehtiin | Aika |
+|:----:|:----:|:-----:|
+| 11 | Käyttöliittymä | 5h |
+| 12 | Käyttöliittymän funktionaalisuus (paljon aikaa meni saada nappi toimimaan oikein tabcontrollissa) | 8h |
+| 13 | Client funktionaalisuus, tcp yhteyden luominen ja testaus, pakettien luominen ja lähettäminen (yritin keksiä kuinka paketteja voitaisiin kategorisoida ja tunnistaa) | 15h |
+| 14 | Client ja Serveri puolen korjaaminen, uudelleenkirjoittaminen | 16h |
+| 15 | Bugien etsimistä ja korjaamista | 6h |
 
 
