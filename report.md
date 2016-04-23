@@ -45,11 +45,9 @@ Ohjelmasta puuttuu useita ominaisuuksia joita ohjelmaan oli tarkoitus tehdä. Tu
 
 ### 3.3 Kuvia
 ![Kuva 1](http://student.labranet.jamk.fi/~H8566/SimpleChat/Connect.PNG)   
-
 Kuva 1, Yhdistäminen ja kanavan luonti
 
 ![Kuva 2](http://student.labranet.jamk.fi/~H8566/SimpleChat/ConnectWindow.PNG)   
-
 Kuva 2, ConnectWindow   
 
 
@@ -58,7 +56,6 @@ Kuva 3, Viestin saaminen
 
 
 ![Kuva 4](http://student.labranet.jamk.fi/~H8566/SimpleChat/Disconnect.PNG)   
-
 Kuva 4, Disconnect
 
 ## 4. Ongelmat, bugit, jatkokehitys
